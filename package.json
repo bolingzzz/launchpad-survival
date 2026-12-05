@@ -1,0 +1,1 @@
+{"description":"Launchpad survival study: how many Solana launchpad tokens still have real liquidity after 7 and 30 days (Superteam Long Tail / CoinGecko)","name":"launchpad-survival","private":true,"scripts":{"analyze":"node analyze.mjs","build":"node fetch.mjs && node analyze.mjs","fetch":"node fetch.mjs"},"type":"module","version":"1.0.0"}

@@ -1,0 +1,6 @@
+.env
+data/progress-*.json
+data/pools-*.jsonl
+node_modules/
+fetch.log
+rate.log
