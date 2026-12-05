@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launchpad Survival Study — most Solana tokens die in 48 hours</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <p class="kicker">Superteam Long Tail &middot; CoinGecko &middot; Analytics, Data &amp; Media</p>
+    <h1>Launchpad Survival Study</h1>
+    <p class="sub">Most Solana tokens die in 48 hours. A month later, the listing has
+    forgotten them. Every pool GeckoTerminal lists for 13 Solana launchpads —
+    counted by age, no samples in the headline numbers.</p>
+    <div class="stats" id="stats"></div>
+    <p class="asof" id="asof"></p>
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h2>Survival curve: still trading, by age</h2>
+        <p class="lede">Share of launched tokens with at least one trade in the last 24 hours.
+        Each line is one launchpad. The day-1 point includes launch-day trades;
+        day 2 is the first clean read — and it is already under 8%.</p>
+      </div>
+      <div class="toggle" role="group" aria-label="Metric">
+        <button id="m-trading" class="on" type="button">Still trading</button>
+        <button id="m-liquid" type="button">Real liquidity</button>
+      </div>
+    </div>
+    <div id="chart"></div>
+    <p class="note" id="chart-note"></p>
+    <p class="note">Day 30 and day 90 are <b>not</b> on this curve: by then the listing has
+    evicted almost every dead token, so the few that remain are a selected
+    residue, not a cohort. Their story is in the next section.</p>
+  </section>
+
+  <section class="card">
+    <h2>The listing forgets</h2>
+    <p class="lede">Tokens still listed on GeckoTerminal, by launch day (all launchpads
+    pooled, log scale). The listing keeps nearly every pool for about a week,
+    then evicts the dead ones — the count collapses at Nov 27, eight days
+    before this fetch.</p>
+    <div id="daily-chart"></div>
+    <p class="note">After 30 days only <b id="listed30">—</b> of the ~113,500 tokens launched
+    in that window are still listed at all; after 90 days, <b id="listed90">—</b>.
+    That disappearance <i>is</i> the 30-day survival story — a rate computed on
+    the few that remain would be survivor bias, so we do not print one as a
+    headline. The residue's own numbers are in the table below, marked *.</p>
+  </section>
+
+  <section class="card">
+    <h2>Survival by launchpad and cohort</h2>
+    <p class="lede">Cohorts are the tokens launched on a given day or window. N is the number
+    of tokens in the cohort, from the full listing. Day 30 and 90 (*) are the
+    still-listed residue only — see “The listing forgets”.</p>
+    <div class="table-wrap">
+      <table id="board">
+        <thead><tr>
+          <th>Launchpad</th>
+          <th class="num">1 day<br><span class="th-sub">Dec 4 &middot; N &middot; alive</span></th>
+          <th class="num">2 days<br><span class="th-sub">Dec 3 &middot; N &middot; alive</span></th>
+          <th class="num">7 days<br><span class="th-sub">Nov 28–30 &middot; N &middot; alive</span></th>
+          <th class="num">30 days *<br><span class="th-sub">Nov 4–6 &middot; residue</span></th>
+          <th class="num">90 days *<br><span class="th-sub">Sep 4–6 &middot; residue</span></th>
+          <th class="num">30d real<br>liquidity *</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="note">“Alive” = at least one trade in the last 24h. “Real liquidity” = $1,000+
+    pooled reserve for AMM launchpads; for bonding-curve launchpads (Pump.fun,
+    Meteora DBC) the API’s reserve figure is unreliable, so the test is
+    fully-diluted value of $10,000+ instead. The two tests are <b>not</b>
+    comparable across launchpad kinds — AMM pools are seeded with reserves at
+    creation and keep them after trading stops, so they pass the reserve test
+    even when dead. Compare the trading metric across launchpads; use liquidity
+    within one launchpad over time. See Methodology.</p>
+    <div class="controls">
+      <button id="copyJson" class="btn" type="button">Copy JSON</button>
+      <button id="dlCsv" class="btn" type="button">Download CSV</button>
+    </div>
+  </section>
+
+  <section class="card" id="grad">
+    <h2>Graduation: Pump.fun &rarr; PumpSwap</h2>
+    <p class="lede">A Pump.fun token “graduates” when its bonding curve fills and it moves to
+    PumpSwap. Graduation is the first filter: most tokens never get there.</p>
+    <div id="grad-body"></div>
+  </section>
+
+  <section class="card">
+    <h2>Top survivors: launched a month ago, still listed, by 24h volume</h2>
+    <p class="lede">The 30-day residue that still trades the most. Names link to Solscan.
+    This is not a recommendation — volume is not quality, and these are the
+    exceptions, not the rule.</p>
+    <div id="tops"></div>
+  </section>
+
+  <section class="card">
+    <h2>How many tokens launch every day?</h2>
+    <p class="lede">Context for the survival rates: the denominator is enormous.</p>
+    <div id="rate"></div>
+  </section>
+
+  <section class="card">
+    <h2>Methodology &amp; limits</h2>
+    <div class="how" id="how"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Data by <a href="https://www.coingecko.com/en/api">CoinGecko API</a> (onchain) &middot;
+  fetched <span id="foot-asof"></span> &middot; static page, no network calls &middot;
+  <a href="https://github.com/bolingzzz/launchpad-survival">Source on GitHub</a></p>
+  <p class="foot-note">Survival rates are measured on the listed pools only — see Methodology.
+  Token names link to Solscan for verification; nothing here is investment advice.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
