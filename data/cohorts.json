@@ -1,0 +1,2260 @@
+{
+  "fetchedAt": "2026-12-05",
+  "totalPools": 253755,
+  "families": {
+    "pumpfun": {
+      "name": "Pump.fun",
+      "kind": "bonding-curve",
+      "totalTokens": 233996,
+      "cohorts": {
+        "d1": {
+          "n": 35725,
+          "residue": false,
+          "alive": 23450,
+          "alivePct": 65.6,
+          "liquid": 2274,
+          "liquidPct": 6.4,
+          "flatlinedPct": 34.4,
+          "medianVol24": 72.46,
+          "medianReserve": 1250.27,
+          "medianFdv": 1838.11,
+          "graduated": 2534,
+          "graduatedPct": 7.1,
+          "graduatedAlivePct": 70.7,
+          "top": [
+            {
+              "name": "FURTIVE / SOL",
+              "mint": "CyKoddiEPYvB76a2qnwyvwLD8pnXN6cN1QUJ5FH1MLgJ",
+              "created": "2026-12-04",
+              "vol24": 34566656.36,
+              "reserve": 0,
+              "fdv": 254844.71,
+              "graduated": true
+            },
+            {
+              "name": "ACR / SOL",
+              "mint": "3cHV8ycpo5jYMMUF5S7Pq16DKCXd5etXC29YVbikUjFH",
+              "created": "2026-12-04",
+              "vol24": 34055806.49,
+              "reserve": 0,
+              "fdv": 213279.26,
+              "graduated": true
+            },
+            {
+              "name": "MRV / SOL",
+              "mint": "D5fZQPVP9pY7TExz6BK77h2yvniURPQuEDY5JWVm2GHi",
+              "created": "2026-12-04",
+              "vol24": 32334358.84,
+              "reserve": 0,
+              "fdv": 54566.83,
+              "graduated": true
+            },
+            {
+              "name": "QRL / SOL",
+              "mint": "Dg7vgLgKvtYcCbzkVZZxMKBqnusT9rzfdmrnQiFiTy6N",
+              "created": "2026-12-04",
+              "vol24": 20839639.54,
+              "reserve": 0.01,
+              "fdv": 68746.15,
+              "graduated": true
+            },
+            {
+              "name": "QRL / SOL",
+              "mint": "2JY7ntuMrF5u9XyTZgvG222bftyLZmUPhbgPtMMqiuZT",
+              "created": "2026-12-04",
+              "vol24": 19764638.71,
+              "reserve": 0.07,
+              "fdv": 36899311.83,
+              "graduated": true
+            }
+          ]
+        },
+        "d2": {
+          "n": 29914,
+          "residue": false,
+          "alive": 2335,
+          "alivePct": 7.8,
+          "liquid": 1771,
+          "liquidPct": 5.9,
+          "flatlinedPct": 92.2,
+          "medianVol24": 0,
+          "medianReserve": 1251.8,
+          "medianFdv": 1923.64,
+          "graduated": 2131,
+          "graduatedPct": 7.1,
+          "graduatedAlivePct": 20.9,
+          "top": [
+            {
+              "name": "ACR / SOL",
+              "mint": "c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump",
+              "created": "2026-12-03",
+              "vol24": 4876433.4,
+              "reserve": 513121.4,
+              "fdv": 3517578762.02,
+              "graduated": true
+            },
+            {
+              "name": "VIDA / SOL",
+              "mint": "13qp25B4TbLcFeYY1Rs27mug1fYKDmfCqkzfj9uwpump",
+              "created": "2026-12-03",
+              "vol24": 3422066.61,
+              "reserve": 544465.2,
+              "fdv": 76202463.47,
+              "graduated": true
+            },
+            {
+              "name": "ACR / SOL",
+              "mint": "6ZyUWJmaQFAgg2RBFg1UHnSwLeY9VyvAtNgsEJixpump",
+              "created": "2026-12-03",
+              "vol24": 1434525.14,
+              "reserve": 1256.8,
+              "fdv": 7536.7,
+              "graduated": true
+            },
+            {
+              "name": "OPCAT / WBTC",
+              "mint": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+              "created": "2026-12-03",
+              "vol24": 1273757.87,
+              "reserve": 28737.82,
+              "fdv": 478816.99,
+              "graduated": true
+            },
+            {
+              "name": "QEPE / SOL",
+              "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
+              "created": "2026-12-03",
+              "vol24": 1272941.54,
+              "reserve": 2314.65,
+              "fdv": 7200.2,
+              "graduated": true
+            }
+          ]
+        },
+        "d7": {
+          "n": 64309,
+          "residue": false,
+          "alive": 876,
+          "alivePct": 1.4,
+          "liquid": 4812,
+          "liquidPct": 7.5,
+          "flatlinedPct": 98.6,
+          "medianVol24": 0,
+          "medianReserve": 1585.19,
+          "medianFdv": 2010.57,
+          "graduated": 5600,
+          "graduatedPct": 8.7,
+          "graduatedAlivePct": 5.2,
+          "top": [
+            {
+              "name": "UGOS / SOL",
+              "mint": "12HTogYMgqF9T86MctTPNiGYFKPDLE9U4AvPtm1Dpump",
+              "created": "2026-11-29",
+              "vol24": 341589.15,
+              "reserve": 1777.04,
+              "fdv": 7673.3,
+              "graduated": true
+            },
+            {
+              "name": "GROKSIE / SOL",
+              "mint": "5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump",
+              "created": "2026-11-28",
+              "vol24": 236687.59,
+              "reserve": 13668.65,
+              "fdv": 43519.94,
+              "graduated": true
+            },
+            {
+              "name": "INFINITE / SOL",
+              "mint": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+              "created": "2026-11-30",
+              "vol24": 165256.19,
+              "reserve": 30796.14,
+              "fdv": 134961.76,
+              "graduated": true
+            },
+            {
+              "name": "XDC NET / USDC",
+              "mint": "SaUNS2tP83H3UbWWCfQvbWzzQU47qyt24cUufAspump",
+              "created": "2026-11-30",
+              "vol24": 158168.14,
+              "reserve": 252540.24,
+              "fdv": 6477567.2,
+              "graduated": true
+            },
+            {
+              "name": "fuck / SOL",
+              "mint": "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump",
+              "created": "2026-11-29",
+              "vol24": 110128,
+              "reserve": 7660.03,
+              "fdv": 28794.8,
+              "graduated": true
+            }
+          ]
+        },
+        "d30": {
+          "n": 645,
+          "residue": true,
+          "alive": 195,
+          "alivePct": 30.2,
+          "liquid": 34,
+          "liquidPct": 5.3,
+          "flatlinedPct": 69.8,
+          "medianVol24": 0,
+          "medianReserve": 1571.68,
+          "medianFdv": 2007.03,
+          "graduated": 250,
+          "graduatedPct": 38.8,
+          "graduatedAlivePct": 39.2,
+          "top": [
+            {
+              "name": "UHI / SOL",
+              "mint": "34As1e1Kop9zBvu5e84kjg452Uigq8krcoGEJiWRpump",
+              "created": "2026-11-04",
+              "vol24": 32257.28,
+              "reserve": 40524.9,
+              "fdv": 354770.56,
+              "graduated": true
+            },
+            {
+              "name": "Amika / SOL",
+              "mint": "6NkaU1hq3MqwPapru9uLyKaKGQwAZR1Uf6SHGLHQpump",
+              "created": "2026-11-05",
+              "vol24": 26088.91,
+              "reserve": 8811.15,
+              "fdv": 24100.72,
+              "graduated": true
+            },
+            {
+              "name": "Sclans / SOL",
+              "mint": "5PwYusKfXKZJk6HHbiPo8fvfaH5t8KLzBiHDPWynpump",
+              "created": "2026-11-05",
+              "vol24": 22176.62,
+              "reserve": 6280.36,
+              "fdv": 12919.06,
+              "graduated": true
+            },
+            {
+              "name": "Rocco / TTWO",
+              "mint": "HZbiEpF2oM658EpjNRRqxharz5L9Ddm8akpSH2R5pump",
+              "created": "2026-11-05",
+              "vol24": 14271.54,
+              "reserve": 18007.52,
+              "fdv": 30733.68,
+              "graduated": true
+            },
+            {
+              "name": "SOUVENIR / WBTC",
+              "mint": "5wSQpQfbdSKs7amvyxa2XTzWXNyionERZWdDWykYm1At",
+              "created": "2026-11-05",
+              "vol24": 13320.9,
+              "reserve": 22581.85,
+              "fdv": 126970.82,
+              "graduated": true
+            }
+          ]
+        },
+        "d90": {
+          "n": 151,
+          "residue": true,
+          "alive": 40,
+          "alivePct": 26.5,
+          "liquid": 16,
+          "liquidPct": 10.6,
+          "flatlinedPct": 73.5,
+          "medianVol24": 0,
+          "medianReserve": 1535.51,
+          "medianFdv": 1957.67,
+          "graduated": 93,
+          "graduatedPct": 61.6,
+          "graduatedAlivePct": 30.1,
+          "top": [
+            {
+              "name": "SAAR / SOL",
+              "mint": "8H5yfL1GoDETLDaLYZzrgQuZs37eiKJjdfP21b6ypump",
+              "created": "2026-09-04",
+              "vol24": 7021.24,
+              "reserve": 10060.25,
+              "fdv": 21739.46,
+              "graduated": true
+            },
+            {
+              "name": "STEVE / SOL",
+              "mint": "BDYQgba7FVBpqaMyMcLW1ENP81VEYwGfCs6TsC5Fpump",
+              "created": "2026-09-05",
+              "vol24": 2022.97,
+              "reserve": 6125.13,
+              "fdv": 11205.95,
+              "graduated": true
+            },
+            {
+              "name": "TEKOSHI / SOL",
+              "mint": "4TMjhvPhYEveScyUSQJcwnuh5gN1BzLwrmsV4bVBpump",
+              "created": "2026-09-06",
+              "vol24": 1774.64,
+              "reserve": 12578.51,
+              "fdv": 48920.88,
+              "graduated": true
+            },
+            {
+              "name": "wheelsmith / SOL",
+              "mint": "EHpaxqVVjyyPt2cjfft5SqTkfaEjCF7RUCaFxCrZpump",
+              "created": "2026-09-05",
+              "vol24": 1708.68,
+              "reserve": 7771.19,
+              "fdv": 11911.45,
+              "graduated": true
+            },
+            {
+              "name": "CHOP / SOL",
+              "mint": "GH37DfLYgT9wPNzzE1TSvBKH4cCRndJwT1M2pRrPpump",
+              "created": "2026-09-06",
+              "vol24": 840.23,
+              "reserve": 20402.97,
+              "fdv": 105886.77,
+              "graduated": true
+            }
+          ]
+        }
+      }
+    },
+    "launchlab": {
+      "name": "Raydium LaunchLab",
+      "kind": "amm",
+      "totalTokens": 3592,
+      "cohorts": {
+        "d1": {
+          "n": 403,
+          "residue": false,
+          "alive": 314,
+          "alivePct": 77.9,
+          "liquid": 330,
+          "liquidPct": 81.9,
+          "flatlinedPct": 22.1,
+          "medianVol24": 337.68,
+          "medianReserve": 1531.57,
+          "medianFdv": 1792.04,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "FIRES / MCDx",
+              "mint": "EkoxQXnGJcS93wBHfyLedBaFos36vHarMpRHJnekuUkR",
+              "created": "2026-12-04",
+              "vol24": 37122.17,
+              "reserve": 2670.45,
+              "fdv": 2668.65,
+              "graduated": false
+            },
+            {
+              "name": "BTC / SOL",
+              "mint": "bcr7BPPJAXXSigAE5cEKuoL4wk4avUoWNvEkV3YCcEe",
+              "created": "2026-12-04",
+              "vol24": 34298.46,
+              "reserve": 1808.91,
+              "fdv": 1972.76,
+              "graduated": false
+            },
+            {
+              "name": "TENDIES / SOL",
+              "mint": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+              "created": "2026-12-04",
+              "vol24": 31210.36,
+              "reserve": 0,
+              "fdv": 27398.15,
+              "graduated": false
+            },
+            {
+              "name": "ICEBOX / SOL",
+              "mint": "iceBD8jMn3n4i5tmYS1Rrvho37yFuaxWio48TJmXsSs",
+              "created": "2026-12-04",
+              "vol24": 24526.03,
+              "reserve": 5036.69,
+              "fdv": 9620.04,
+              "graduated": false
+            },
+            {
+              "name": "AEQUOR / SOL",
+              "mint": "Gxye6BKMQT8ijUoN3ZafMZeCnbvM8VP646XtjtHFTray",
+              "created": "2026-12-04",
+              "vol24": 20471.03,
+              "reserve": 8958.39,
+              "fdv": 25948.35,
+              "graduated": false
+            }
+          ]
+        },
+        "d2": {
+          "n": 354,
+          "residue": false,
+          "alive": 17,
+          "alivePct": 4.8,
+          "liquid": 242,
+          "liquidPct": 68.4,
+          "flatlinedPct": 95.2,
+          "medianVol24": 0,
+          "medianReserve": 1526.63,
+          "medianFdv": 1853.81,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "FAIR / SOL",
+              "mint": "DGN2Y1LjPjCFv7CpgvqDMwhgnayuof5auTK7zoVSbXnG",
+              "created": "2026-12-03",
+              "vol24": 3306.3,
+              "reserve": 5632.2,
+              "fdv": 5643.93,
+              "graduated": false
+            },
+            {
+              "name": "GVUE / SOL",
+              "mint": "7ZKHqGBJSp4aJnB5doLh4kk3tHZWpDHVorSmJKGamray",
+              "created": "2026-12-03",
+              "vol24": 3168.43,
+              "reserve": 6461.62,
+              "fdv": 12682.1,
+              "graduated": false
+            },
+            {
+              "name": "ANALOS / SOL",
+              "mint": "BGEe3uDFUN82eFQQRVwktq7eDUDMhoRtaZGgvC6tG2pE",
+              "created": "2026-12-03",
+              "vol24": 378,
+              "reserve": 1939.71,
+              "fdv": 1996.06,
+              "graduated": false
+            },
+            {
+              "name": "QRR / hSOL",
+              "mint": "Eq31ugcJui6QUH2PTREXXqHWjmw2KBEUPrB3WGfLs1Rm",
+              "created": "2026-12-03",
+              "vol24": 76.94,
+              "reserve": 1714.56,
+              "fdv": 1715.36,
+              "graduated": false
+            },
+            {
+              "name": "QGCAT / SOL",
+              "mint": "AVk6aqBUdXneH45FKxnd2JGcaCP9EhNqJHW4e1A5dray",
+              "created": "2026-12-03",
+              "vol24": 33.03,
+              "reserve": 1559.58,
+              "fdv": 1626.87,
+              "graduated": false
+            }
+          ]
+        },
+        "d7": {
+          "n": 1271,
+          "residue": false,
+          "alive": 13,
+          "alivePct": 1,
+          "liquid": 966,
+          "liquidPct": 76,
+          "flatlinedPct": 99,
+          "medianVol24": 0,
+          "medianReserve": 1988.73,
+          "medianFdv": 1958.21,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "BIGFATFISH / SOL",
+              "mint": "Fb9Z9RzC6SHif1r98RQzCXkVt9E1YwhaQXbWVB8H1r2R",
+              "created": "2026-11-29",
+              "vol24": 116.03,
+              "reserve": 10489.93,
+              "fdv": 11048.8,
+              "graduated": false
+            },
+            {
+              "name": "SPDOG / SOL",
+              "mint": "EMVaz3mrfTYef6V4JD9csYdKL2zEo7jG8UpX6yfdiLdo",
+              "created": "2026-11-30",
+              "vol24": 101.55,
+              "reserve": 3192.9,
+              "fdv": 4288.7,
+              "graduated": false
+            },
+            {
+              "name": "SANTAWIF / SOL",
+              "mint": "8xve5cvJqtX9YLmSemHKYMpzisMLZ1u7bM13KaxdiLdo",
+              "created": "2026-11-29",
+              "vol24": 43.56,
+              "reserve": 1687.53,
+              "fdv": 1945.59,
+              "graduated": false
+            },
+            {
+              "name": "YDAETS / SOL",
+              "mint": "8FGtyF6YT1M9dtpPwDMgSGAaZN39dfN382dvmEDv7gLr",
+              "created": "2026-11-29",
+              "vol24": 32.06,
+              "reserve": 15084.01,
+              "fdv": 16256.36,
+              "graduated": false
+            },
+            {
+              "name": "Rings / hSOL",
+              "mint": "95z5mGW4Fh9LX6Wp8nEwJgcev85kjbGCLwLpG2eJf1fU",
+              "created": "2026-11-28",
+              "vol24": 28.9,
+              "reserve": 1558.94,
+              "fdv": 1641.05,
+              "graduated": false
+            }
+          ]
+        },
+        "d30": {
+          "n": 31,
+          "residue": true,
+          "alive": 9,
+          "alivePct": 29,
+          "liquid": 28,
+          "liquidPct": 90.3,
+          "flatlinedPct": 71,
+          "medianVol24": 0,
+          "medianReserve": 2032.76,
+          "medianFdv": 2000.57,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "BabyStonks / STNK",
+              "mint": "3Szx3PL2eugBcgpfVu6WyPuTJGkn8D82q2Ke5y1fLoat",
+              "created": "2026-11-04",
+              "vol24": 928.66,
+              "reserve": 13753.67,
+              "fdv": 15461.74,
+              "graduated": false
+            },
+            {
+              "name": "Casino / DKNG",
+              "mint": "4V5U6TCB3QUoeHNf7cFaQzT1m79DdZadG1Jhh33fLoat",
+              "created": "2026-11-06",
+              "vol24": 163.07,
+              "reserve": 17283.67,
+              "fdv": 17582.57,
+              "graduated": false
+            },
+            {
+              "name": "LYTMUS / SOL",
+              "mint": "GXiE8EhkUs3EbiTqNmj1CqxDroSRhcv6wKY355xEJ7zW",
+              "created": "2026-11-04",
+              "vol24": 46.74,
+              "reserve": 1602.55,
+              "fdv": 1869.5,
+              "graduated": false
+            },
+            {
+              "name": "XINU / wXMR",
+              "mint": "7ZKfebqxBj26M8qHxuxoZLukYscjXWX3kB9rqWZgueNF",
+              "created": "2026-11-04",
+              "vol24": 30.67,
+              "reserve": 1123.72,
+              "fdv": 1333.4,
+              "graduated": false
+            },
+            {
+              "name": "PARA / SOL",
+              "mint": "GkrZpvucLPFSmQquxgWUnFxm9W4RiVDc2jcUmHy7zray",
+              "created": "2026-11-04",
+              "vol24": 14.89,
+              "reserve": 1588.1,
+              "fdv": 1796.88,
+              "graduated": false
+            }
+          ]
+        },
+        "d90": {
+          "n": 2,
+          "residue": true,
+          "alive": 0,
+          "alivePct": 0,
+          "liquid": 2,
+          "liquidPct": 100,
+          "flatlinedPct": 100,
+          "medianVol24": 0,
+          "medianReserve": 2016.46,
+          "medianFdv": 1984.36,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "PRCG / SOL",
+              "mint": "eLHwUHxFCSeE58kpmRKLJtgDJvFvUzHH6JPkApffray",
+              "created": "2026-09-05",
+              "vol24": 0,
+              "reserve": 2032.83,
+              "fdv": 2037.38,
+              "graduated": false
+            },
+            {
+              "name": "PSR / SOL",
+              "mint": "ErEoyFyHqQewwfPVHwzQmLHM56jF9w544AD9JPUFTRiX",
+              "created": "2026-09-04",
+              "vol24": 0,
+              "reserve": 2000.09,
+              "fdv": 1931.34,
+              "graduated": false
+            }
+          ]
+        }
+      }
+    },
+    "meteora-dbc": {
+      "name": "Meteora DBC",
+      "kind": "bonding-curve",
+      "totalTokens": 10254,
+      "cohorts": {
+        "d1": {
+          "n": 1462,
+          "residue": false,
+          "alive": 803,
+          "alivePct": 54.9,
+          "liquid": 893,
+          "liquidPct": 61.1,
+          "flatlinedPct": 45.1,
+          "medianVol24": 0.01,
+          "medianReserve": 0,
+          "medianFdv": 23208.88,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "LONGE / USDC",
+              "mint": "4tAEEfjRe1KjoMwcshrygH1ymJh5boGtYp7nvnTKgmgm",
+              "created": "2026-12-04",
+              "vol24": 60350.05,
+              "reserve": 14950.93,
+              "fdv": 15205.77,
+              "graduated": false
+            },
+            {
+              "name": "QED / SOL",
+              "mint": "6yWWbXRuAQn1ctw6SrSqcQAM4VJfNukbr1EPL7ZBMAHg",
+              "created": "2026-12-04",
+              "vol24": 47172.82,
+              "reserve": 1712.74,
+              "fdv": 1792.16,
+              "graduated": false
+            },
+            {
+              "name": "STRATA / SOL",
+              "mint": "3gU4ftWhJ5FCbTekV3ah7jM2M2Mhi6AUjVCWjPvB7sp9",
+              "created": "2026-12-04",
+              "vol24": 45110.87,
+              "reserve": 5483.65,
+              "fdv": 5843.79,
+              "graduated": false
+            },
+            {
+              "name": "CIES / SOL",
+              "mint": "ArybA7h3SoeEEvjpdEiJRPCYNN36tsS9sfrurHVDKviR",
+              "created": "2026-12-04",
+              "vol24": 20409.55,
+              "reserve": 5691.5,
+              "fdv": 9262.14,
+              "graduated": false
+            },
+            {
+              "name": "GORF / USDC",
+              "mint": "GaavRVc91X9PqNLkNuVm3jkRH3hbnMJTdXhGCiCcXz8k",
+              "created": "2026-12-04",
+              "vol24": 19979.32,
+              "reserve": 0,
+              "fdv": 1018008.35,
+              "graduated": false
+            }
+          ]
+        },
+        "d2": {
+          "n": 1271,
+          "residue": false,
+          "alive": 22,
+          "alivePct": 1.7,
+          "liquid": 745,
+          "liquidPct": 58.6,
+          "flatlinedPct": 98.3,
+          "medianVol24": 0,
+          "medianReserve": 0,
+          "medianFdv": 25109.02,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "ENVIDIUH / BITGOIN",
+              "mint": "FScAqo1Srx1iAG4Je2z4uwZquE32UVZLn9HFqxusREri",
+              "created": "2026-12-03",
+              "vol24": 1644.38,
+              "reserve": 1017.77,
+              "fdv": 1090.38,
+              "graduated": false
+            },
+            {
+              "name": "BMB / BITGOIN",
+              "mint": "ChGZUxZjE9TQzZD5xhTkiHcjc85hMQLcFMK3NSoxdFJx",
+              "created": "2026-12-03",
+              "vol24": 1070.12,
+              "reserve": 1353.95,
+              "fdv": 1640.93,
+              "graduated": false
+            },
+            {
+              "name": "CHSH / SOL",
+              "mint": "EBSUPN6PRLmjSThWY14PaCsrNqACX3PCkjVDF66GCHSH",
+              "created": "2026-12-03",
+              "vol24": 693.86,
+              "reserve": 1708.07,
+              "fdv": 1630.21,
+              "graduated": false
+            },
+            {
+              "name": "LONGH / USDC",
+              "mint": "9tCDMFAfSn6bzvV8kGVcz9ttDBVC6UY6m6Xn3BXohype",
+              "created": "2026-12-03",
+              "vol24": 374.19,
+              "reserve": 12702.82,
+              "fdv": 15168.16,
+              "graduated": false
+            },
+            {
+              "name": "RPEPE / ETHEREM",
+              "mint": "7bj5ePdmeveA4XXqyZ6JqCc763DtfkgDqKmhHEKUcTm5",
+              "created": "2026-12-03",
+              "vol24": 159.75,
+              "reserve": 407.66,
+              "fdv": 446.73,
+              "graduated": false
+            }
+          ]
+        },
+        "d7": {
+          "n": 3133,
+          "residue": false,
+          "alive": 13,
+          "alivePct": 0.4,
+          "liquid": 1593,
+          "liquidPct": 50.8,
+          "flatlinedPct": 99.6,
+          "medianVol24": 0,
+          "medianReserve": 0,
+          "medianFdv": 17559.36,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "ZEECASH / BITGOIN",
+              "mint": "3rPDVvCpXeUSszaPg9dYoTkGkMVtWfDoAsUs1s6ZFE4u",
+              "created": "2026-11-30",
+              "vol24": 8229.6,
+              "reserve": 2933.32,
+              "fdv": 3730.62,
+              "graduated": false
+            },
+            {
+              "name": "XYZHub / SOL",
+              "mint": "DL1K4HEdJy9ACFMEchHC6RDRpNM9PRvULJi34mxyzhub",
+              "created": "2026-11-29",
+              "vol24": 6437.05,
+              "reserve": 4322.26,
+              "fdv": 5654.9,
+              "graduated": false
+            },
+            {
+              "name": "BGH / BITGOIN",
+              "mint": "vQG5z9Po5zyXk1mSGU3LrAFjw6nDbRAhd7zqDxAMSoh",
+              "created": "2026-11-29",
+              "vol24": 237.66,
+              "reserve": 1231.29,
+              "fdv": 1283.96,
+              "graduated": false
+            },
+            {
+              "name": "JACKPOT / SOL",
+              "mint": "JACK9Wbr4CNCZLCgVXJFWH1FY9JXj6azt48BKLMXthvL",
+              "created": "2026-11-29",
+              "vol24": 60.29,
+              "reserve": 1807.54,
+              "fdv": 2055.38,
+              "graduated": false
+            },
+            {
+              "name": "PLAZA / SOL",
+              "mint": "EDt7kjbn3Z1kRxiq3NT5Vw6sYKkuFJygVzHkgbVYPLA",
+              "created": "2026-11-29",
+              "vol24": 47.64,
+              "reserve": 2438.89,
+              "fdv": 3153.45,
+              "graduated": false
+            }
+          ]
+        },
+        "d30": {
+          "n": 7,
+          "residue": true,
+          "alive": 4,
+          "alivePct": 57.1,
+          "liquid": 0,
+          "liquidPct": 0,
+          "flatlinedPct": 42.9,
+          "medianVol24": 8.28,
+          "medianReserve": 1633.23,
+          "medianFdv": 1846.76,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "BY / SOL",
+              "mint": "6kDjbgEmsYPFz5MUPmf23GZkHy1Z2NWneYz5hJdaYdMy",
+              "created": "2026-11-04",
+              "vol24": 395.97,
+              "reserve": 1627.36,
+              "fdv": 1846.76,
+              "graduated": false
+            },
+            {
+              "name": "MINT / ED",
+              "mint": "Djbw533EWUYChCaUcRFisncyvznaZ5R3NdQPoNpmmint",
+              "created": "2026-11-05",
+              "vol24": 21.36,
+              "reserve": 1767.82,
+              "fdv": 2120.34,
+              "graduated": false
+            },
+            {
+              "name": "MARS / SOL",
+              "mint": "V8D9aSZoosqCdnx7oyzExQaAgiV5dprwxf4a6n3MLHm",
+              "created": "2026-11-04",
+              "vol24": 14.17,
+              "reserve": 1449.6,
+              "fdv": 1610.69,
+              "graduated": false
+            },
+            {
+              "name": "BWAVE / SOL",
+              "mint": "Bd4W5YJpQYk25xbi1H7SweRdJDqy4mgYPefKkN7XoRZf",
+              "created": "2026-11-04",
+              "vol24": 8.28,
+              "reserve": 1633.23,
+              "fdv": 1673.5,
+              "graduated": false
+            },
+            {
+              "name": "金币 / ANTFUN",
+              "mint": "2uvt8txF4HjLC7WEuKwzrGwhr5YkMqRbriwtqnLQugan",
+              "created": "2026-11-06",
+              "vol24": 0,
+              "reserve": 241.51,
+              "fdv": 233.39,
+              "graduated": false
+            }
+          ]
+        },
+        "d90": {
+          "n": 2,
+          "residue": true,
+          "alive": 1,
+          "alivePct": 50,
+          "liquid": 0,
+          "liquidPct": 0,
+          "flatlinedPct": 50,
+          "medianVol24": 24.39,
+          "medianReserve": 643.93,
+          "medianFdv": 727.34,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "STEPE / SOL",
+              "mint": "D1abKp4WwkjYQX8qq7YYNmJoFZaNiACg7ziumZR4EcVw",
+              "created": "2026-09-05",
+              "vol24": 48.77,
+              "reserve": 1038.24,
+              "fdv": 1176.43,
+              "graduated": false
+            },
+            {
+              "name": "星币 / ANTFUN",
+              "mint": "7xj2ZnVfGkwCCD1nn671sMeAdjYNN7seeSpUHRVK4gan",
+              "created": "2026-09-05",
+              "vol24": 0,
+              "reserve": 249.62,
+              "fdv": 278.26,
+              "graduated": false
+            }
+          ]
+        }
+      }
+    },
+    "letsbonk": {
+      "name": "letsbonk.fun",
+      "kind": "amm",
+      "totalTokens": 1176,
+      "cohorts": {
+        "d1": {
+          "n": 86,
+          "residue": false,
+          "alive": 69,
+          "alivePct": 80.2,
+          "liquid": 83,
+          "liquidPct": 96.5,
+          "flatlinedPct": 19.8,
+          "medianVol24": 418.87,
+          "medianReserve": 1642.36,
+          "medianFdv": 1934.15,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "Satoshi / WBTC",
+              "mint": "3N4mKfMgkzNkVZPmP8fUR2Tp3uNCJH7RQnevUd7Sis5u",
+              "created": "2026-12-04",
+              "vol24": 36835.28,
+              "reserve": 0,
+              "fdv": 24013.92,
+              "graduated": false
+            },
+            {
+              "name": "BOL / WBTC",
+              "mint": "2QeHA2za3AsPpCTAuZhwQCtmJR7knRDTi1XnYfZqbonk",
+              "created": "2026-12-04",
+              "vol24": 10592.09,
+              "reserve": 1874.23,
+              "fdv": 1966.31,
+              "graduated": false
+            },
+            {
+              "name": "SI / WBTC",
+              "mint": "4TRbXr8TBuLiLDUReusv63tREwKeZFn4yg9Ex4pokqtM",
+              "created": "2026-12-04",
+              "vol24": 7342.62,
+              "reserve": 1537.01,
+              "fdv": 1768.61,
+              "graduated": false
+            },
+            {
+              "name": "CHEEMSMAS / Bonk",
+              "mint": "GByuwnskiXs16gw9uFtcjmsXQkEA28aMEbpdjr7Rbonk",
+              "created": "2026-12-04",
+              "vol24": 6768.93,
+              "reserve": 1769.13,
+              "fdv": 2046.52,
+              "graduated": false
+            },
+            {
+              "name": "BONK / Bonk",
+              "mint": "YMwzdwyLKeid12ka9uZ93cSLaywmG8zW85qNpDobonk",
+              "created": "2026-12-04",
+              "vol24": 5696.27,
+              "reserve": 1813.31,
+              "fdv": 2022.98,
+              "graduated": false
+            }
+          ]
+        },
+        "d2": {
+          "n": 45,
+          "residue": false,
+          "alive": 3,
+          "alivePct": 6.7,
+          "liquid": 44,
+          "liquidPct": 97.8,
+          "flatlinedPct": 93.3,
+          "medianVol24": 0,
+          "medianReserve": 1719.39,
+          "medianFdv": 2041.71,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "qBTC / WBTC",
+              "mint": "2amyd5NeQLtX3TRTWsrB8fYrPN13Fnkmb29Ydc7uBiBH",
+              "created": "2026-12-03",
+              "vol24": 3.23,
+              "reserve": 1509.8,
+              "fdv": 1736.66,
+              "graduated": false
+            },
+            {
+              "name": "BPADF1 / SOL",
+              "mint": "GY3NL6dMcBsL2BDZcYWr3teYF5bAvb6K8g3bVwvvgRuF",
+              "created": "2026-12-03",
+              "vol24": 2,
+              "reserve": 1536,
+              "fdv": 1834.6,
+              "graduated": false
+            },
+            {
+              "name": "SRC / WBTC",
+              "mint": "8gazLUpFTsNwN7cu9KvstYv97xp4gWeNG4C5XFkoc94f",
+              "created": "2026-12-03",
+              "vol24": 1.9,
+              "reserve": 1671.16,
+              "fdv": 1829.32,
+              "graduated": false
+            },
+            {
+              "name": "test / SOL",
+              "mint": "GLrxtCrUsrRp9uENrCm6efCz5MPSLThLwWcdzg16eAtL",
+              "created": "2026-12-03",
+              "vol24": 0,
+              "reserve": 1585.98,
+              "fdv": 1868.01,
+              "graduated": false
+            },
+            {
+              "name": "TEST / SOL",
+              "mint": "p5ZeWv2ksYgP9otJdEQKu58jNAoknsne3xW9UNtPTYV",
+              "created": "2026-12-03",
+              "vol24": 0,
+              "reserve": 1585.98,
+              "fdv": 1868.01,
+              "graduated": false
+            }
+          ]
+        },
+        "d7": {
+          "n": 34,
+          "residue": false,
+          "alive": 0,
+          "alivePct": 0,
+          "liquid": 34,
+          "liquidPct": 100,
+          "flatlinedPct": 100,
+          "medianVol24": 0,
+          "medianReserve": 2077.63,
+          "medianFdv": 2044.29,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "DOGGO / Bonk",
+              "mint": "88V1nMCU4thURopZqWpc25sRhDwpjFaj7B3k2H4SBo4D",
+              "created": "2026-11-29",
+              "vol24": 0,
+              "reserve": 2026.98,
+              "fdv": 1968.88,
+              "graduated": false
+            },
+            {
+              "name": "Dong / Bonk",
+              "mint": "EkbHU3Nu7FjhDg7Z3UqnBJL1c5iPCa7xfubSspQYbonk",
+              "created": "2026-11-28",
+              "vol24": 0,
+              "reserve": 2739.58,
+              "fdv": 2743.85,
+              "graduated": false
+            },
+            {
+              "name": "DEBTDOG / USD1",
+              "mint": "6AycSQTzi1Pm2wadLvPmxns3KmWiUTGVXVRzCkb3bonk",
+              "created": "2026-11-28",
+              "vol24": 0,
+              "reserve": 2027.44,
+              "fdv": 2026.41,
+              "graduated": false
+            },
+            {
+              "name": "ηυραν / SOL",
+              "mint": "3Qfgw1vWyioCWcm77EyAyKDTuweSfmGMeyCJTFDibonk",
+              "created": "2026-11-30",
+              "vol24": 0,
+              "reserve": 2092.28,
+              "fdv": 2063.97,
+              "graduated": false
+            },
+            {
+              "name": "DOGGO / Bonk",
+              "mint": "4P5jnG5s212VsMezQteucZrAEdNWJeADiEhs8VMBKzDz",
+              "created": "2026-11-29",
+              "vol24": 0,
+              "reserve": 2079.25,
+              "fdv": 2029.47,
+              "graduated": false
+            }
+          ]
+        },
+        "d30": {
+          "n": 0,
+          "residue": true,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        },
+        "d90": {
+          "n": 0,
+          "residue": true,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        }
+      }
+    },
+    "bags": {
+      "name": "Bags.fm",
+      "kind": "amm",
+      "totalTokens": 1059,
+      "cohorts": {
+        "d1": {
+          "n": 123,
+          "residue": false,
+          "alive": 72,
+          "alivePct": 58.5,
+          "liquid": 26,
+          "liquidPct": 21.1,
+          "flatlinedPct": 41.5,
+          "medianVol24": 104.87,
+          "medianReserve": 0,
+          "medianFdv": 321579.8,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "JESUS / SOL",
+              "mint": "HFXf7wD5FBn8y4rqtDzhM6GH8RiFg2LaAbGEm9CbBAGS",
+              "created": "2026-12-04",
+              "vol24": 38224.12,
+              "reserve": 0,
+              "fdv": 28585.78,
+              "graduated": false
+            },
+            {
+              "name": "CI / SOL",
+              "mint": "8tyFaENA7n8ggAKnQ5RPhyWR2vHYjKXDUdigEDsEBAGS",
+              "created": "2026-12-04",
+              "vol24": 2275.99,
+              "reserve": 1599.59,
+              "fdv": 1788.09,
+              "graduated": false
+            },
+            {
+              "name": "OUT / SOL",
+              "mint": "FQNvgC8rno4RrPNVkfS61t9ZuWHv6TrdqeZMQHy7BAGS",
+              "created": "2026-12-04",
+              "vol24": 1436.85,
+              "reserve": 13611.24,
+              "fdv": 13905.35,
+              "graduated": false
+            },
+            {
+              "name": "CODERED / SOL",
+              "mint": "C95WZ5EFTStQTp8RfdYhXH5vue8G5315RBi1XVjgu7NM",
+              "created": "2026-12-04",
+              "vol24": 1343.64,
+              "reserve": 0,
+              "fdv": 322631.75,
+              "graduated": false
+            },
+            {
+              "name": "POINTLES / SOL",
+              "mint": "BeeaJSipUTwPk5bbkFcacyWrPH1fEFcBgEvekLwEFRrs",
+              "created": "2026-12-04",
+              "vol24": 1319.6,
+              "reserve": 0,
+              "fdv": 318956.1,
+              "graduated": false
+            }
+          ]
+        },
+        "d2": {
+          "n": 204,
+          "residue": false,
+          "alive": 4,
+          "alivePct": 2,
+          "liquid": 122,
+          "liquidPct": 59.8,
+          "flatlinedPct": 98,
+          "medianVol24": 0,
+          "medianReserve": 10901.93,
+          "medianFdv": 14001.76,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "TOM / SOL",
+              "mint": "86etSXbgJkfpV94tEuaZiTMTL9VTJjmkjFPBk5kiBAGS",
+              "created": "2026-12-03",
+              "vol24": 5765.97,
+              "reserve": 1837.83,
+              "fdv": 1875.82,
+              "graduated": false
+            },
+            {
+              "name": "FLAMINGO / SOL",
+              "mint": "CDW3aW5c6N6msmS14zej6yTqFtSnv4TeSbPXQe2BAGS",
+              "created": "2026-12-03",
+              "vol24": 6.41,
+              "reserve": 10959.79,
+              "fdv": 13405.29,
+              "graduated": false
+            },
+            {
+              "name": "VAULT / SOL",
+              "mint": "7SYFB27k7fc6LSkwKA1aEES9GDnmMDxxVkUddJgCBAGS",
+              "created": "2026-12-03",
+              "vol24": 6.31,
+              "reserve": 10862.78,
+              "fdv": 13195.49,
+              "graduated": false
+            },
+            {
+              "name": "DRAKE / SOL",
+              "mint": "3ckSGw5PpcpRRbB9WwS8Y3nTr4pofXYe2EZ3M4aFBAGS",
+              "created": "2026-12-03",
+              "vol24": 2.82,
+              "reserve": 11062.63,
+              "fdv": 11256.58,
+              "graduated": false
+            },
+            {
+              "name": "‮APORUE / SOL",
+              "mint": "9vyTB8vmjcs5rDz2BfU4N45QwdrvbEb3ashceoAfhKjp",
+              "created": "2026-12-03",
+              "vol24": 0,
+              "reserve": 0,
+              "fdv": 100226.06,
+              "graduated": false
+            }
+          ]
+        },
+        "d7": {
+          "n": 363,
+          "residue": false,
+          "alive": 0,
+          "alivePct": 0,
+          "liquid": 166,
+          "liquidPct": 45.7,
+          "flatlinedPct": 100,
+          "medianVol24": 0,
+          "medianReserve": 0,
+          "medianFdv": 106010.99,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "TURING / SOL",
+              "mint": "7RcghtWSXRaSMAUY5HRhCmFxMBL9UAde8gRmxVZ7BAGS",
+              "created": "2026-11-30",
+              "vol24": 0,
+              "reserve": 2112.23,
+              "fdv": 2080,
+              "graduated": false
+            },
+            {
+              "name": "EGGSPI / SOL",
+              "mint": "597vrdxZNyUkh62T5WPrkZdSscwkRuFYfayLjn2jBAGS",
+              "created": "2026-11-29",
+              "vol24": 0,
+              "reserve": 14569.62,
+              "fdv": 14388.74,
+              "graduated": false
+            },
+            {
+              "name": "‮ENIN / SOL",
+              "mint": "7f3e2Z4CZVjMVEVfvuRFCtCAxdokYiEd56NrdjNpx8Pq",
+              "created": "2026-11-29",
+              "vol24": 0,
+              "reserve": 699960.46,
+              "fdv": 689611.42,
+              "graduated": false
+            },
+            {
+              "name": "AASS / SOL",
+              "mint": "A3kofhTdLo5ksbWRF17k2DGzW9brHxg9H3D97rfTTmtK",
+              "created": "2026-11-30",
+              "vol24": 0,
+              "reserve": 0,
+              "fdv": 717270.98,
+              "graduated": false
+            },
+            {
+              "name": "‮GNIRH / SOL",
+              "mint": "FCeegztmdxEWpQfCo1UyP6dUofXG3kZa3ce42pNrB3iE",
+              "created": "2026-11-29",
+              "vol24": 0,
+              "reserve": 0,
+              "fdv": 108649.11,
+              "graduated": false
+            }
+          ]
+        },
+        "d30": {
+          "n": 9,
+          "residue": true,
+          "alive": 0,
+          "alivePct": 0,
+          "liquid": 9,
+          "liquidPct": 100,
+          "flatlinedPct": 100,
+          "medianVol24": 0,
+          "medianReserve": 1832.68,
+          "medianFdv": 2169.19,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "ZCAT / SOL",
+              "mint": "8ym7LbbCA337hhGcTBuLkN6k2xTy91nRFFsW2Fj9BAGS",
+              "created": "2026-11-06",
+              "vol24": 0,
+              "reserve": 1832.51,
+              "fdv": 2168.47,
+              "graduated": false
+            },
+            {
+              "name": "KLAUDIA / SOL",
+              "mint": "5kpnbf5trZq6icHQqDXMcfHM9NxofCw9nSDShpjtBAGS",
+              "created": "2026-11-06",
+              "vol24": 0,
+              "reserve": 1967.88,
+              "fdv": 2145.23,
+              "graduated": false
+            },
+            {
+              "name": "XMONEY / SOL",
+              "mint": "HEvUfL2qfMk2KzguAdL6uBu5JEbRuAYZ7Rui4hGSBAGS",
+              "created": "2026-11-06",
+              "vol24": 0,
+              "reserve": 2204.89,
+              "fdv": 2179.59,
+              "graduated": false
+            },
+            {
+              "name": "KARDASHEV / SOL",
+              "mint": "7fM4PZwitaZqN9iRvhcc8n38JFX3duKoLDvkczBtBAGS",
+              "created": "2026-11-05",
+              "vol24": 0,
+              "reserve": 1824.35,
+              "fdv": 2147.59,
+              "graduated": false
+            },
+            {
+              "name": "PMARCA / SOL",
+              "mint": "H7fNJyQSG9QVdzHJTRUUzCqQAiZUmreVdvPQKpwQBAGS",
+              "created": "2026-11-05",
+              "vol24": 0,
+              "reserve": 1753.73,
+              "fdv": 2092.21,
+              "graduated": false
+            }
+          ]
+        },
+        "d90": {
+          "n": 1,
+          "residue": true,
+          "alive": 0,
+          "alivePct": 0,
+          "liquid": 1,
+          "liquidPct": 100,
+          "flatlinedPct": 100,
+          "medianVol24": 0,
+          "medianReserve": 2365.58,
+          "medianFdv": 2255.48,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "FROGE / SOL",
+              "mint": "HL1FD3WjpLY5rJwjW8jnwdpH22D2RydQy2EbqHFWBAGS",
+              "created": "2026-09-05",
+              "vol24": 0,
+              "reserve": 2365.58,
+              "fdv": 2255.48,
+              "graduated": false
+            }
+          ]
+        }
+      }
+    },
+    "moonshot": {
+      "name": "Moonshot",
+      "kind": "amm",
+      "totalTokens": 191,
+      "cohorts": {
+        "d1": {
+          "n": 18,
+          "residue": false,
+          "alive": 11,
+          "alivePct": 61.1,
+          "liquid": 18,
+          "liquidPct": 100,
+          "flatlinedPct": 38.9,
+          "medianVol24": 1.25,
+          "medianReserve": 4296.7,
+          "medianFdv": 5014.87,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "SONG / USDC",
+              "mint": "2qVaBsiPonaMpXHn92GcDj279zo4HPnF1RBsuz7wmoon",
+              "created": "2026-12-04",
+              "vol24": 157.07,
+              "reserve": 4573.48,
+              "fdv": 5076.54,
+              "graduated": false
+            },
+            {
+              "name": "BOOBOO / USDC",
+              "mint": "6Tn17YjM4wM14hbYpAMDjsm1AwQMcrvUmgB7LF9Jmoon",
+              "created": "2026-12-04",
+              "vol24": 24.92,
+              "reserve": 4905.26,
+              "fdv": 5059.57,
+              "graduated": false
+            },
+            {
+              "name": "I / USDC",
+              "mint": "FyRJ4R6MNp1LKKHM5yMvRkY7xCCo7iwS6XfqBPg2moon",
+              "created": "2026-12-04",
+              "vol24": 18.32,
+              "reserve": 4334.01,
+              "fdv": 5067.87,
+              "graduated": false
+            },
+            {
+              "name": "Apple / USDC",
+              "mint": "AtZCLGC5cthQX9WCofEXqxMSW9fZDc6WVRbK7aFsmoon",
+              "created": "2026-12-04",
+              "vol24": 8.51,
+              "reserve": 4278.25,
+              "fdv": 5015.31,
+              "graduated": false
+            },
+            {
+              "name": "MOVES / USDC",
+              "mint": "4h13pyPtQNsd7mW6foqjNxiqq4kr2BvEa8pEpKtimoon",
+              "created": "2026-12-04",
+              "vol24": 7.67,
+              "reserve": 4304.92,
+              "fdv": 5015.64,
+              "graduated": false
+            }
+          ]
+        },
+        "d2": {
+          "n": 10,
+          "residue": false,
+          "alive": 2,
+          "alivePct": 20,
+          "liquid": 10,
+          "liquidPct": 100,
+          "flatlinedPct": 80,
+          "medianVol24": 0,
+          "medianReserve": 4015.39,
+          "medianFdv": 5010.19,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "ISYOURTIME / USDC",
+              "mint": "HeQL8VTwbWoZQmyrGdmq5q3qyxbD4YkLsUyVgmSmoon",
+              "created": "2026-12-03",
+              "vol24": 17.21,
+              "reserve": 4881.74,
+              "fdv": 5113.4,
+              "graduated": false
+            },
+            {
+              "name": "THREAT / USDC",
+              "mint": "7hi5hVALG7PA46ztFcshfJmiVWXLTYodPrYyHztLmoon",
+              "created": "2026-12-03",
+              "vol24": 9.77,
+              "reserve": 4758.92,
+              "fdv": 5024.98,
+              "graduated": false
+            },
+            {
+              "name": "MMMM / USDC",
+              "mint": "Fig4ZDVmAQRk6mNGiMpsNiT2Rja5VmQfwrApdryMmoon",
+              "created": "2026-12-03",
+              "vol24": 0,
+              "reserve": 4104.96,
+              "fdv": 5105.09,
+              "graduated": false
+            },
+            {
+              "name": "SHIVA / USDC",
+              "mint": "EJvSiNbvAUN3arMLyPMP526b2RNP6SHfE3JDx5BTmoon",
+              "created": "2026-12-03",
+              "vol24": 0,
+              "reserve": 4053.57,
+              "fdv": 5032.05,
+              "graduated": false
+            },
+            {
+              "name": "NXR / USDC",
+              "mint": "ALnHAY5pMBRJYMcRDJ1YgbQYhaLzoq7mrduMSsgxmoon",
+              "created": "2026-12-03",
+              "vol24": 0,
+              "reserve": 3904.12,
+              "fdv": 5010.58,
+              "graduated": false
+            }
+          ]
+        },
+        "d7": {
+          "n": 33,
+          "residue": false,
+          "alive": 2,
+          "alivePct": 6.1,
+          "liquid": 33,
+          "liquidPct": 100,
+          "flatlinedPct": 93.9,
+          "medianVol24": 0,
+          "medianReserve": 5018.92,
+          "medianFdv": 5018.53,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "TRUMPACCTS / USDC",
+              "mint": "Eh2GsqdqqbMiCNFMz2YzS4xpj8m4kZAjvSv4kzbUmoon",
+              "created": "2026-11-30",
+              "vol24": 314.48,
+              "reserve": 5725.09,
+              "fdv": 6221.2,
+              "graduated": false
+            },
+            {
+              "name": "PPH / USDC",
+              "mint": "GZxM3banfvkL1ZjtBuDWCP1BcySvtzwC2CDW88iEmoon",
+              "created": "2026-11-30",
+              "vol24": 8.93,
+              "reserve": 4661.82,
+              "fdv": 5018.99,
+              "graduated": false
+            },
+            {
+              "name": "ETERNAL / USDC",
+              "mint": "2Z4cmfPcrktgbC8DyGLaQa6Bz7xCDAkZefWMdNdbmoon",
+              "created": "2026-11-28",
+              "vol24": 0,
+              "reserve": 3928.86,
+              "fdv": 5018.53,
+              "graduated": false
+            },
+            {
+              "name": "ROYALITY / USDC",
+              "mint": "9xVUPURR7rbyG63vTdTzMRbPReuARqnCpenzhH3omoon",
+              "created": "2026-11-29",
+              "vol24": 0,
+              "reserve": 4085.62,
+              "fdv": 5287.74,
+              "graduated": false
+            },
+            {
+              "name": "SHDW / USDC",
+              "mint": "AsJkNZLosbQ9VfYrsjwW1zQt32qiXKJ4CZZNFmUjmoon",
+              "created": "2026-11-28",
+              "vol24": 0,
+              "reserve": 5150.87,
+              "fdv": 5006.12,
+              "graduated": false
+            }
+          ]
+        },
+        "d30": {
+          "n": 4,
+          "residue": true,
+          "alive": 0,
+          "alivePct": 0,
+          "liquid": 4,
+          "liquidPct": 100,
+          "flatlinedPct": 100,
+          "medianVol24": 0,
+          "medianReserve": 4821.28,
+          "medianFdv": 5018.76,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "ZMP / USDC",
+              "mint": "CwAMLmZXt76zX56GoeZtjR1ixhUr3mQs57r2mCGBmoon",
+              "created": "2026-11-06",
+              "vol24": 0,
+              "reserve": 3157.11,
+              "fdv": 5019.03,
+              "graduated": false
+            },
+            {
+              "name": "FUHIGHER / USDC",
+              "mint": "5zByL1A5aeM8g1tjpi7oDFXTpDdqH5721JhK2Sydmoon",
+              "created": "2026-11-06",
+              "vol24": 0,
+              "reserve": 5056.03,
+              "fdv": 5055.7,
+              "graduated": false
+            },
+            {
+              "name": "CALIFORNIA / USDC",
+              "mint": "72HBbxSrRvbfubtz527Z4yFhfh2uMQA2XnAzEtkvmoon",
+              "created": "2026-11-06",
+              "vol24": 0,
+              "reserve": 5010.32,
+              "fdv": 5018.49,
+              "graduated": false
+            },
+            {
+              "name": "GTA6 / USDC",
+              "mint": "8Ry8b5TA2FBXkRq4WLvrongUqdiBkx7wDZgH9qAXmoon",
+              "created": "2026-11-04",
+              "vol24": 0,
+              "reserve": 4632.25,
+              "fdv": 5011.9,
+              "graduated": false
+            }
+          ]
+        },
+        "d90": {
+          "n": 3,
+          "residue": true,
+          "alive": 0,
+          "alivePct": 0,
+          "liquid": 3,
+          "liquidPct": 100,
+          "flatlinedPct": 100,
+          "medianVol24": 0,
+          "medianReserve": 4647.63,
+          "medianFdv": 5024.97,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "GTA6 / USDC",
+              "mint": "BDjL5Te3ywTPyhPrtsMgCYA2YLAPS4ubQR1skRdJmoon",
+              "created": "2026-09-06",
+              "vol24": 0,
+              "reserve": 5112.84,
+              "fdv": 5033.48,
+              "graduated": false
+            },
+            {
+              "name": "GTA6 / USDC",
+              "mint": "8JFKu2yQXMzVU49j91StjrvETfxaEgG8aPJGjkLQmoon",
+              "created": "2026-09-05",
+              "vol24": 0,
+              "reserve": 4647.63,
+              "fdv": 5024.97,
+              "graduated": false
+            },
+            {
+              "name": "GTA6 / USDC",
+              "mint": "J7eWTLuzxfn4nPJxkmPdy5eo5qBUaLiscrf1W3Esmoon",
+              "created": "2026-09-05",
+              "vol24": 0,
+              "reserve": 4563.31,
+              "fdv": 5020.74,
+              "graduated": false
+            }
+          ]
+        }
+      }
+    },
+    "moonit": {
+      "name": "Moonit",
+      "kind": "amm",
+      "totalTokens": 110,
+      "cohorts": {
+        "d1": {
+          "n": 17,
+          "residue": false,
+          "alive": 7,
+          "alivePct": 41.2,
+          "liquid": 17,
+          "liquidPct": 100,
+          "flatlinedPct": 58.8,
+          "medianVol24": 0,
+          "medianReserve": 1221.75,
+          "medianFdv": 1847.53,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "ONLYFANS / SOL",
+              "mint": "DgeZmFSmYqDMUUkjqhCtp6wpZUnEGXZ4sMB5rNAMmoon",
+              "created": "2026-12-04",
+              "vol24": 2.64,
+              "reserve": 1228.29,
+              "fdv": 1847.53,
+              "graduated": false
+            },
+            {
+              "name": "Cybp / SOL",
+              "mint": "C1KKkBWb5yemvwYULN9WkQk5JEGdpUPzyy2GmdZ1wr9j",
+              "created": "2026-12-04",
+              "vol24": 1.88,
+              "reserve": 1258.4,
+              "fdv": 1880.59,
+              "graduated": false
+            },
+            {
+              "name": "SLOWLORI / SOL",
+              "mint": "GvSMqjq5r34CYLxrWQP2PtqRspB44DR1BNTnBXHpmoon",
+              "created": "2026-12-04",
+              "vol24": 0.91,
+              "reserve": 1221.15,
+              "fdv": 1704.31,
+              "graduated": false
+            },
+            {
+              "name": "MargaretAI / SOL",
+              "mint": "5ZF3yN3662DNsAZABPCU7Qh3DvXw7udnvb6jtxNhmoon",
+              "created": "2026-12-04",
+              "vol24": 0.34,
+              "reserve": 1318.76,
+              "fdv": 1838.65,
+              "graduated": false
+            },
+            {
+              "name": "TI25 / SOL",
+              "mint": "8vuZoJZATmQ5XVy55EkMexy4qj21qmVR51P1FvwZmoon",
+              "created": "2026-12-04",
+              "vol24": 0.3,
+              "reserve": 1220.74,
+              "fdv": 1704.63,
+              "graduated": false
+            }
+          ]
+        },
+        "d2": {
+          "n": 10,
+          "residue": false,
+          "alive": 0,
+          "alivePct": 0,
+          "liquid": 9,
+          "liquidPct": 90,
+          "flatlinedPct": 100,
+          "medianVol24": 0,
+          "medianReserve": 1239.59,
+          "medianFdv": 1891.26,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "TGM$ / SOL",
+              "mint": "4xhyfP418CRzcFGqgPA91aoNvRG4ZFXgQxqxNH63moon",
+              "created": "2026-12-03",
+              "vol24": 0,
+              "reserve": 1197.59,
+              "fdv": 1910.23,
+              "graduated": false
+            },
+            {
+              "name": "whit / SOL",
+              "mint": "DQxoKzXqwNQEYcN1k27ecVoP6UVFkqcYiGnwLaNe914D",
+              "created": "2026-12-03",
+              "vol24": 0,
+              "reserve": 1220.77,
+              "fdv": 1965.27,
+              "graduated": false
+            },
+            {
+              "name": "FBR / SOL",
+              "mint": "AE2AX96ZjhK461L6v3i9LFxwY5wZ49dp39YPRNC8e7Yj",
+              "created": "2026-12-03",
+              "vol24": 0,
+              "reserve": 1292.1,
+              "fdv": 1850.7,
+              "graduated": false
+            },
+            {
+              "name": "9Bn2XVu7sJQAqSWHSGEaaCM49RobtuNt3sqr6KTFXMcG / SOL",
+              "mint": "9Bn2XVu7sJQAqSWHSGEaaCM49RobtuNt3sqr6KTFXMcG",
+              "created": "2026-12-03",
+              "vol24": 0,
+              "reserve": 1193.84,
+              "fdv": 1873.14,
+              "graduated": false
+            },
+            {
+              "name": "2BADA / SOL",
+              "mint": "4WqFHHhpy3EnPBHACXC8AxEn6RMAJxnQwxqttYMUCZNd",
+              "created": "2026-12-03",
+              "vol24": 0,
+              "reserve": 1265.76,
+              "fdv": 1817.88,
+              "graduated": false
+            }
+          ]
+        },
+        "d7": {
+          "n": 47,
+          "residue": false,
+          "alive": 0,
+          "alivePct": 0,
+          "liquid": 46,
+          "liquidPct": 97.9,
+          "flatlinedPct": 100,
+          "medianVol24": 0,
+          "medianReserve": 1627.67,
+          "medianFdv": 1997.06,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": [
+            {
+              "name": "KIRA3 / SOL",
+              "mint": "F4gkjYtW9VNtErgT7JUfbYoP2jsLuRg4JgALgaDKmoon",
+              "created": "2026-11-29",
+              "vol24": 0,
+              "reserve": 1632.52,
+              "fdv": 1998.15,
+              "graduated": false
+            },
+            {
+              "name": "ALMO / SOL",
+              "mint": "FU4478fNCdk6GQXLfn4qiEL1xW3hfVDB4C3ozUkMmoon",
+              "created": "2026-11-29",
+              "vol24": 0,
+              "reserve": 1649.43,
+              "fdv": 2019.2,
+              "graduated": false
+            },
+            {
+              "name": "SPUP / SOL",
+              "mint": "ByTB9Wz8bX3fLZJkXyUbPkF2DzEFShXuo4kAhpMQmoon",
+              "created": "2026-11-30",
+              "vol24": 0,
+              "reserve": 1612.47,
+              "fdv": 1990.84,
+              "graduated": false
+            },
+            {
+              "name": "D.O.P.E / SOL",
+              "mint": "DVFCDAKPoPmkHofj5cnW9bJn6VV3bUXZvLTRfTkomoon",
+              "created": "2026-11-30",
+              "vol24": 0,
+              "reserve": 1794.53,
+              "fdv": 2216.96,
+              "graduated": false
+            },
+            {
+              "name": "TURTLESAI / SOL",
+              "mint": "GvPDchFhxoVWJ4nwN7psKhS2nJsTUp5URfeD7cf2moon",
+              "created": "2026-11-29",
+              "vol24": 0,
+              "reserve": 1632.59,
+              "fdv": 2008.22,
+              "graduated": false
+            }
+          ]
+        },
+        "d30": {
+          "n": 0,
+          "residue": true,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        },
+        "d90": {
+          "n": 0,
+          "residue": true,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        }
+      }
+    },
+    "boop": {
+      "name": "Boop.fun",
+      "kind": "amm",
+      "totalTokens": 4,
+      "cohorts": {
+        "d1": {
+          "n": 0,
+          "residue": false,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        },
+        "d2": {
+          "n": 0,
+          "residue": false,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        },
+        "d7": {
+          "n": 0,
+          "residue": false,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        },
+        "d30": {
+          "n": 0,
+          "residue": true,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        },
+        "d90": {
+          "n": 0,
+          "residue": true,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        }
+      }
+    },
+    "other": {
+      "name": "Other small launchpads",
+      "kind": "amm",
+      "totalTokens": 2,
+      "cohorts": {
+        "d1": {
+          "n": 0,
+          "residue": false,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        },
+        "d2": {
+          "n": 0,
+          "residue": false,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        },
+        "d7": {
+          "n": 0,
+          "residue": false,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        },
+        "d30": {
+          "n": 0,
+          "residue": true,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        },
+        "d90": {
+          "n": 0,
+          "residue": true,
+          "alive": 0,
+          "alivePct": null,
+          "liquid": 0,
+          "liquidPct": null,
+          "flatlinedPct": null,
+          "medianVol24": null,
+          "medianReserve": null,
+          "medianFdv": null,
+          "graduated": null,
+          "graduatedPct": null,
+          "graduatedAlivePct": null,
+          "top": []
+        }
+      }
+    }
+  },
+  "launchRate": {
+    "from": "2026-12-05T13:00:28.303Z",
+    "to": "2026-12-05T13:05:33.040Z",
+    "spanMin": 5.07895,
+    "newPoolsInWindow": 164,
+    "estLaunchesPerDay": 46498,
+    "dexMix": {
+      "pump-fun": 101,
+      "raydium-launchlab": 1,
+      "meteora-damm-v2": 6,
+      "pumpswap": 10,
+      "bags-fm": 1,
+      "moonit": 1
+    }
+  },
+  "context": {
+    "fetched_at": "2026-12-05T12:59:41.613Z",
+    "sol": {
+      "solana": {
+        "usd": 53.96,
+        "usd_24h_change": -18.213721918357077
+      }
+    }
+  },
+  "gradOverlap": {
+    "pumpswapPools": 31839,
+    "matchingPumpfunMint": 2565,
+    "pct": 8.1
+  },
+  "pooled": {
+    "d1": {
+      "n": 37834,
+      "alive": 24726,
+      "alivePct": 65.4
+    },
+    "d2": {
+      "n": 31808,
+      "alive": 2383,
+      "alivePct": 7.5
+    },
+    "d7": {
+      "n": 69190,
+      "alive": 904,
+      "alivePct": 1.3
+    },
+    "d30": {
+      "n": 696,
+      "alive": 208,
+      "alivePct": 29.9
+    },
+    "d90": {
+      "n": 159,
+      "alive": 41,
+      "alivePct": 25.8
+    }
+  },
+  "daily": [
+    {
+      "date": "2026-11-22",
+      "n": 691,
+      "alive": 150
+    },
+    {
+      "date": "2026-11-23",
+      "n": 791,
+      "alive": 132
+    },
+    {
+      "date": "2026-11-24",
+      "n": 1069,
+      "alive": 198
+    },
+    {
+      "date": "2026-11-25",
+      "n": 1353,
+      "alive": 238
+    },
+    {
+      "date": "2026-11-26",
+      "n": 1718,
+      "alive": 301
+    },
+    {
+      "date": "2026-11-27",
+      "n": 2423,
+      "alive": 202
+    },
+    {
+      "date": "2026-11-28",
+      "n": 17035,
+      "alive": 208
+    },
+    {
+      "date": "2026-11-29",
+      "n": 24888,
+      "alive": 291
+    },
+    {
+      "date": "2026-11-30",
+      "n": 27267,
+      "alive": 405
+    },
+    {
+      "date": "2026-12-01",
+      "n": 29810,
+      "alive": 554
+    },
+    {
+      "date": "2026-12-02",
+      "n": 30283,
+      "alive": 917
+    },
+    {
+      "date": "2026-12-03",
+      "n": 31808,
+      "alive": 2383
+    },
+    {
+      "date": "2026-12-04",
+      "n": 37834,
+      "alive": 24726
+    },
+    {
+      "date": "2026-12-05",
+      "n": 15976,
+      "alive": 15976
+    }
+  ],
+  "headlines": {
+    "best2d": {
+      "id": "pumpfun",
+      "name": "Pump.fun",
+      "n": 29914,
+      "alivePct": 7.8
+    },
+    "worst2d": {
+      "id": "meteora-dbc",
+      "name": "Meteora DBC",
+      "n": 1271,
+      "alivePct": 1.7
+    },
+    "pooled2d": {
+      "n": 31808,
+      "alive": 2383,
+      "alivePct": 7.5
+    },
+    "pooled7d": {
+      "n": 69190,
+      "alive": 904,
+      "alivePct": 1.3
+    },
+    "pooled1d": {
+      "n": 37834,
+      "alive": 24726,
+      "alivePct": 65.4
+    },
+    "launchedPerDay": 37834,
+    "listed30dPct": 0.6,
+    "listed90dPct": 0.1,
+    "pumpfunGrad7d": 8.7,
+    "pumpfunGrad30d": 38.8
+  }
+}
